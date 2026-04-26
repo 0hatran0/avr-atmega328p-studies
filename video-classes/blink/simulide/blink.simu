@@ -1,0 +1,6 @@
+<circuit type="simulide_0.1">
+ 
+Arduino Uno-5: 
+<item Show_id="true" labely="-20" itemtype="Arduino" vflip="1" valLabelx="0" program="/home/hatran/Documentos/GITHUB/avr-atmega328p-studies/video-classes/blink/build/main.hex" labelrot="0" valLabely="0" rotation="0" x="-372" y="-316" valLabRot="0" objectName="Arduino Uno-5" labelx="0" hflip="1" Mhz="16" id="Arduino Uno-5"/>
+ 
+</circuit>

@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# build
+build/
+
+# arquivos compilados
+*.elf
+*.hex
+*.o
+
+# temporários
+*.swp
+*~
